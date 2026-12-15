@@ -1,0 +1,10 @@
+{
+  "description": "Browse handcrafted bouquets, customize designs, and send order requests with ease. A floral boutique platform for customers and shop owners to manage products and enquiries.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
